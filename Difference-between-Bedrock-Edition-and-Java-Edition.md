@@ -18,3 +18,12 @@ Location is not in the `particles` folder, but in the `particle_definitions` fol
 |particles_blend|Same as Bedrock Edition.|
 |particles_add|It's unfortunately be same as `particle_sheet_translucent` now.|
 |particles_opaque|Same as `particle_sheet_opaque`.|
+
+# [Example effects](https://learn.microsoft.com/zh-cn/minecraft/creator/reference/content/particlesreference/particlesintroduction?view=minecraft-bedrock-stable#example-effects)
+- particlestorm:golden_ball
+- particlestorm:green_ring
+- snowstorm:loading
+- snowstorm:magic
+- snowstorm:rain
+- snowstorm:rainbow
+- snowstorm:trail
