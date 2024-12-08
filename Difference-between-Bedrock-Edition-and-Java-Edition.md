@@ -16,7 +16,7 @@ Location is not in the `particles` folder, but in the `particle_definitions` fol
 |no_render|As the name suggests.|
 |particles_alpha|Same as Bedrock Edition.|
 |particles_blend|Same as Bedrock Edition.|
-|particles_add|It's unfortunately be same as `particle_sheet_translucent` now.|
+|particles_add|Same as Bedrock Edition.|
 |particles_opaque|Same as `particle_sheet_opaque`.|
 
 # [Example effects](https://learn.microsoft.com/zh-cn/minecraft/creator/reference/content/particlesreference/particlesintroduction?view=minecraft-bedrock-stable#example-effects)
